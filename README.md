@@ -1,14 +1,22 @@
-# fritzing-bin
+# fritzing-bin: build Fritzing from source with GitHub Actions
 
-Get [Fritzing](https://fritzing.org) for Windows, macOS or Linux without paying, built by GitHub from the [official source code](https://github.com/fritzing/fritzing-app).
+Build the open-source [Fritzing](https://fritzing.org) electronics design software (breadboard, schematic and PCB views) for Windows, macOS or Linux from the [official source code](https://github.com/fritzing/fritzing-app), using GitHub Actions. You fork this repository, start the workflow, and download your own build. This repository does not publish binaries: your build is created in your own fork, and GitHub deletes it after 2 days.
 
-This project is not part of the Fritzing project. It does not change the Fritzing source code.
+This is an unofficial helper. It is not part of the Fritzing project. It does not change the Fritzing source code.
 
 > [!NOTE]
 > The official builds cost money at [fritzing.org](https://fritzing.org). This money helps the Fritzing team.
 > If you use Fritzing frequently, buy the official build.
 
 You need a free [GitHub account](https://github.com/signup). You do not need to install anything.
+
+## Free Fritzing download: no crack needed
+
+Looking for a free, cracked or pirated Fritzing? You do not need one, and you should stay away from them: files from unknown sites can contain malware and never get updates.
+
+Fritzing is open source ([GPL v3](https://github.com/fritzing/fritzing-app/blob/develop/LICENSE.GPL3)). Anyone may build it from the official source code, for free and legally. This project does that for you on GitHub's servers. You get a free download of Fritzing for Windows, macOS or Linux, built from the official source code, with no license key and no crack. The workflow and its logs are public, so you can see exactly what it does.
+
+The cost is a little work: you start the build yourself (Part 1), and it takes 10 to 60 minutes. The official build at [fritzing.org](https://fritzing.org) is ready to download and its price funds the Fritzing team. If it is affordable for you, please buy it.
 
 ## Part 1: Make your build
 
