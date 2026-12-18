@@ -1,22 +1,14 @@
-# fritzing-bin: build Fritzing from source with GitHub Actions
+# fritzing-bin
 
-Build the open-source [Fritzing](https://fritzing.org) electronics design software (breadboard, schematic and PCB views) for Windows, macOS or Linux from the [official source code](https://github.com/fritzing/fritzing-app), using GitHub Actions. You fork this repository, start the workflow, and download your own build. This repository does not publish binaries: your build is created in your own fork, and GitHub deletes it after 2 days.
+Build [Fritzing](https://fritzing.org) for Windows, macOS or Linux, for free, from the [official open-source code](https://github.com/fritzing/fritzing-app) with GitHub Actions. Nothing to install: GitHub builds it for you, and you download the result.
 
-This is an unofficial helper. It is not part of the Fritzing project. It does not change the Fritzing source code.
+This project is not part of the Fritzing project. It does not change the Fritzing source code, and it does not publish binaries: each build is created in your own fork and GitHub deletes it after 2 days.
 
 > [!NOTE]
 > The official builds cost money at [fritzing.org](https://fritzing.org). This money helps the Fritzing team.
 > If you use Fritzing frequently, buy the official build.
 
 You need a free [GitHub account](https://github.com/signup). You do not need to install anything.
-
-## Free Fritzing download: no crack needed
-
-Looking for a free, cracked or pirated Fritzing? You do not need one, and you should stay away from them: files from unknown sites can contain malware and never get updates.
-
-Fritzing is open source ([GPL v3](https://github.com/fritzing/fritzing-app/blob/develop/LICENSE.GPL3)). Anyone may build it from the official source code, for free and legally. This project does that for you on GitHub's servers. You get a free download of Fritzing for Windows, macOS or Linux, built from the official source code, with no license key and no crack. The workflow and its logs are public, so you can see exactly what it does.
-
-The cost is a little work: you start the build yourself (Part 1), and it takes 10 to 60 minutes. The official build at [fritzing.org](https://fritzing.org) is ready to download and its price funds the Fritzing team. If it is affordable for you, please buy it.
 
 ## Part 1: Make your build
 
@@ -97,6 +89,20 @@ These computers are not supported:
 - **Linux on ARM.**
 
 The build reads the Qt version and the versions of all libraries from the Fritzing source code. It also takes the newest parts library. New Fritzing versions do not need changes to this project.
+
+## Questions
+
+**Is this a free download of Fritzing?**
+It is a free way to get Fritzing. Fritzing is open source ([GPL v3](https://github.com/fritzing/fritzing-app/blob/develop/LICENSE.GPL3)), and the paid download at fritzing.org is a ready-made build of the same source code. This project builds that source code for you on GitHub's servers instead. It takes 10 to 60 minutes.
+
+**Do I need a crack, a keygen or a license key?**
+No. The build has no license check and needs no crack. Avoid cracked or pirated copies from unknown websites: you cannot see what is inside them, and they do not get updates. Here the workflow and its logs are public.
+
+**Is it the same Fritzing as the official version?**
+It is built from the official source code, unchanged. It is not signed, so Windows and macOS show a warning on the first start (see Part 2). The official build is signed, ready to download and supports the Fritzing team.
+
+**Is it legal?**
+The GPL allows anyone to build and use Fritzing. See Licenses below. This is not legal advice.
 
 ## Licenses
 
